@@ -1,0 +1,6 @@
+# Wi-Fi credentials (see esp32/wifi_config_example.py)
+esp32/wifi_config.py
+
+# Python
+__pycache__/
+*.pyc
